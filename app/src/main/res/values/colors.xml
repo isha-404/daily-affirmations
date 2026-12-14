@@ -1,0 +1,12 @@
+<resources>
+    <color name="pastel_blue">#C6DEF1</color>
+    <color name="pastel_purple">#DBCDF0</color>
+    <color name="pastel_yellow">#FDFFB6</color>
+    <color name="pastel_green">#E4F1EE</color>
+    <color name="pastel_peach">#F7D59C</color>
+    <color name="pastel_cream">#FFF5C1</color>
+    <color name="pastel_splash">#FAEDCB</color>
+    <color name="pastel_background">#E3F2FD</color>
+    <color name="text_black">#000000</color>
+
+</resources>
