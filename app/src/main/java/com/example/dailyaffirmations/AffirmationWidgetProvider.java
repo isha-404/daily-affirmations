@@ -19,6 +19,17 @@ public class AffirmationWidgetProvider extends AppWidgetProvider {
                 context.getPackageName(), R.layout.widget_affirmation);
         views.setTextViewText(R.id.widgetQuote, quote);
 
+        //added a few lines for widget background
+        int[] backgrounds = {
+                R.drawable.widget_bg_1,
+                R.drawable.widget_bg_2,
+                R.drawable.widget_bg_3,
+                R.drawable.widget_bg_4
+        };
+        Random random = new Random();
+        views.setImageViewResource(R.id.widgetBg,
+                backgrounds[random.nextInt(backgrounds.length)]);
+
         PendingIntent openApp = PendingIntent.getActivity(
                 context, 0,
                 new Intent(context, MainActivity.class),

@@ -1,12 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TextView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/widgetQuote"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:autoSizeTextType="uniform"
-    android:autoSizeMinTextSize="10sp"
-    android:autoSizeMaxTextSize="18sp"
     android:background="@drawable/widget_bg"
-    android:gravity="center"
-    android:padding="12dp"
-    android:textColor="#333333" />
+    android:clipToOutline="true">
+
+    <ImageView
+        android:id="@+id/widgetBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/widgetQuote"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:autoSizeTextType="uniform"
+        android:autoSizeMinTextSize="10sp"
+        android:autoSizeMaxTextSize="18sp"
+        android:gravity="center"
+        android:padding="12dp"
+        android:textColor="#333333" />
+</FrameLayout>

@@ -283,12 +283,14 @@ public class MainActivity extends AppCompatActivity {
         backgroundList = new ArrayList<>(Arrays.asList(backgrounds));
         Collections.shuffle(backgroundList);
 
-        // Show first quote and background
-//        quoteTextView.setText(quotes[rand.nextInt(quotes.length)]);
-//        mainLayout.setBackgroundResource(backgroundList.get(0));
 
         currentIndex = rand.nextInt(quotes.length);
         quoteTextView.setText(quotes[currentIndex]);
+
+        // Show first quote and background
+        mainLayout.setBackgroundResource(backgroundList.get(0));
+        quoteTextView.setText(quotes[rand.nextInt(quotes.length)]);
+
 
 //        nextButton.setOnClickListener(v -> {
 //            Animation fadeOut = AnimationUtils.loadAnimation(MainActivity.this, R.anim.fade_out);
